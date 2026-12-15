@@ -6,11 +6,11 @@
 
 ## 安装
 
-1. 准备 PostgreSQL 16 或更高版本、独立数据库和可访问的 Redis
-2. 下载 `codex-proxy-rs_<版本>_<系统>_<架构>.tar.gz` 和 `checksums.txt`，核对压缩包 SHA-256 后解压。系统选 `linux`、`darwin`（macOS）或 `windows`，架构选 `amd64`（Intel / AMD x64）或 `arm64`（含 Apple 芯片）
+1. 使用 Linux AMD64（`x86_64`，建议 Debian 12 或更新版本，glibc 2.36+）。准备 PostgreSQL 16 或更高版本、独立数据库和可访问的 Redis
+2. 从同一发行版下载 `codex-proxy-rs_<版本>_linux_amd64.tar.gz` 和 `checksums.txt`，在下载目录执行 `sha256sum --ignore-missing -c checksums.txt`，确认压缩包显示 `OK` 后解压
 3. 首次安装将 `deploy/config.example.yaml` 复制为 `deploy/config.yaml`。填写 `store.database`、`store.redis` 连接信息与密码，设置 `admin.default_password`（至少 12 个字符且不含 `$`）
 4. 将 `api.asset_directory` 改为 `../web/dist`，在已有 `host` 下设置 `system_update.deployment_mode: binary`。需要在管理端重启时设置 `system_update.self_restart_enabled: true`，参考下方配置
-5. 在解压目录运行 `./codex-proxy-rs`，Windows 使用 `./codex-proxy-rs.exe`。访问 `http://127.0.0.1:8080`，用 `admin@cpr.local` 和设置的密码登录
+5. 在解压目录运行 `./codex-proxy-rs`。访问 `http://127.0.0.1:8080`，用 `admin@cpr.local` 和设置的密码登录
 
 ## 在线更新
 
