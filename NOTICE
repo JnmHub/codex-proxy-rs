@@ -1,0 +1,4 @@
+Codex Proxy RS
+Based on https://github.com/zyycn/codex-proxy-rs (Apache License 2.0).
+Modified by JnmHub: account management, quality monitoring, request risk controls,
+and binary distribution with a separate update repository.
