@@ -1,7 +1,7 @@
 published:
   '3':
-    stable: 3.109.0
-    rc: 3.109.0
-    beta: 3.109.0
-    alpha: 3.109.0
-version: 3.109.0
+    stable: 3.110.0
+    rc: 3.110.0
+    beta: 3.110.0
+    alpha: 3.110.0
+version: 3.110.0
